@@ -1,0 +1,10 @@
+requests
+spacy
+nltk
+textblob
+vaderSentiment
+scikit-learn
+sentence-transformers
+numpy
+joblib
+rich
